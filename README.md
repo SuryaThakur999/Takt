@@ -32,7 +32,7 @@
 | A calm film for Blue Door Coffee Roasters, 15 seconds                       | `blue-door-coffee.mp4` |
 | A bright, energetic film for Mint Studio, a small design studio, 12 seconds | `mint-studio.mp4`      |
 
-Two things to know before you watch them. The footage is generated colour fields made with ffmpeg (`examples/footage/`), not camera work, so these show the planning, text and timing and not what real clips look like. And they were exported by headless Chrome, which has no AAC encoder, so the audio is Opus. That plays in Chrome, Firefox and VLC but not in QuickTime. `npm run demos` rebuilds them.
+Two things to know before you watch them. The footage is generated colour fields made with ffmpeg (`examples/footage/`), not camera work, so these show the planning, text and timing and not what real clips look like. And Takt exported them at 1280x720 with Opus audio, because headless Chrome has no AAC encoder. The files here are those exports re-encoded with ffmpeg to 1920x1080 H.264 (High profile, CRF 14) with AAC audio at 256 kbps, so they play on iPhone and in QuickTime. The 1080p is an upscale of the 720p picture. `npm run demos` rebuilds the raw exports; the re-encode is one ffmpeg command per file.
 
 ## Quick start
 
