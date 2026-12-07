@@ -24,13 +24,18 @@
 
 ## Examples
 
-`examples/films/` holds three films Takt exported from one-line briefs, plus a screenshot of the editor for each.
+`examples/films/` holds the original demo and three films Takt exported from one-line briefs, plus a screenshot of the editor for each.
 
 | Brief                                                                       | File                   |
 | --------------------------------------------------------------------------- | ---------------------- |
 | A calm film for my cafe Aurel, 15 seconds                                   | `aurel-cafe.mp4`       |
 | A calm film for Blue Door Coffee Roasters, 15 seconds                       | `blue-door-coffee.mp4` |
 | A bright, energetic film for Mint Studio, a small design studio, 12 seconds | `mint-studio.mp4`      |
+
+`takt-demo.mp4` is the first demo Takt exported, with real footage: 18 seconds, 1920x1080, H.264 and AAC. Its picture clips are third-party samples, not footage made for Takt:
+
+- The forest scene appears to be from Big Buck Bunny ((c) Blender Foundation, [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)). I identified it by how it looks and have not confirmed the source.
+- The jellyfish and sea clips are sample clips of unverified origin. The jellyfish one carries a watermark with a web address. They are not Takt-made footage and I have not confirmed their licences.
 
 Two things to know before you watch them. The footage is generated colour fields made with ffmpeg (`examples/footage/`), not camera work, so these show the planning, text and timing and not what real clips look like. And Takt exported them at 1280x720 with Opus audio, because headless Chrome has no AAC encoder. The files here are those exports re-encoded with ffmpeg to 1920x1080 H.264 (High profile, CRF 14) with AAC audio at 256 kbps, so they play on iPhone and in QuickTime. The 1080p is an upscale of the 720p picture. `npm run demos` rebuilds the raw exports; the re-encode is one ffmpeg command per file.
 
