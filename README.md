@@ -18,9 +18,35 @@
   <img src="https://img.shields.io/badge/billing-test%20mode%20only-lightgrey?style=flat" alt="Billing is test mode only">
 </p>
 
-<p align="center"><sub><a href="#examples">Examples</a> · <a href="#quick-start">Quick start</a> · <a href="#structure">Structure</a> · <a href="#tests">Tests</a> · <a href="#known-limits">Known limits</a> · <a href="#license">License</a></sub></p>
+<p align="center"><sub><a href="#what-it-does">What it does</a> · <a href="#how-it-works">How it works</a> · <a href="#examples">Examples</a> · <a href="#quick-start">Quick start</a> · <a href="#how-it-compares">Compare</a> · <a href="#structure">Structure</a> · <a href="#known-limits">Known limits</a> · <a href="#license">License</a></sub></p>
+
+<p align="center">
+  <a href="examples/films/takt-demo.mp4"><img src="assets/hero.gif" alt="An 18 second film Takt exported: word cards, a forest clip with a caption, a spec card and an end card" width="720" /></a>
+  <br />
+  <sub>A real Takt export (click for the MP4). The forest clip is third-party sample footage, see <a href="#examples">Examples</a>.</sub>
+</p>
 
 ---
+
+## What it does
+
+You write a sentence or two: what the film is for, how long, the feeling. Add your own clips, photos and a music track if you have them, or start from just a name. Takt reads the brief, picks a recipe for how the film is built (hook, proof, close), writes the on-screen lines from your own words, and lays the cuts on the beat of your music. You can change any scene, then export.
+
+Three rules the app keeps to:
+
+- Your words stay yours. Typed names and lines go on screen as typed. Anything the planner leaves out is listed, word for word, not dropped quietly.
+- No invented filler. If something is missing, such as a website or opening hours, the scene shows a bracketed `[NEED: ...]` note instead of a made-up line.
+- Nothing leaves your computer. Planning, rendering and export all run in the page.
+
+## How it works
+
+Five steps. [docs/walkthrough.md](docs/walkthrough.md) has each one in detail with screenshots from the real app.
+
+| 1. Brief                                                       | 2. Plan                                                      | 3. Edit                                                           | 4. Export                                                      |
+| -------------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------- | -------------------------------------------------------------- |
+| <img src="docs/img/02-brief.png" alt="Brief step" width="240"> | <img src="docs/img/03-plan.png" alt="Plan step" width="240"> | <img src="docs/img/04-scenes.png" alt="Scene editor" width="240"> | <img src="docs/img/06-ready.png" alt="Film ready" width="240"> |
+
+Under the hood the film goes plan, then render, then export, all in `src/lib`. [docs/architecture.md](docs/architecture.md) describes it.
 
 ## Examples
 
@@ -58,6 +84,7 @@ Node 20 or newer.
 | `npm run build`        | `tsc -b` then `vite build`                                                   |
 | `npm run build:single` | Builds, then packs the app into one HTML file (`scripts/package-single.mjs`) |
 | `npm run demos`        | Re-exports the three example films (build first; needs Chrome and ffmpeg)    |
+| `npm run walkthrough`  | Re-captures the screenshots in `docs/img` (build first)                      |
 | `npm test`             | Unit tests, then a build and the browser tests against `dist/`               |
 | `npm run test:unit`    | Unit tests only (no browser needed)                                          |
 | `npm run lint`         | oxlint                                                                       |
@@ -80,12 +107,25 @@ src/
 public/               icons, manifest, service worker (sw.js), _headers
 tests/                unit/, e2e/, fixtures/ (generated), run.mjs
 examples/             demo films and the generated footage they use
-assets/               README banner
-docs/                 architecture and recipe library notes
+assets/               README banner and hero animation
+docs/                 walkthrough, architecture, recipe library notes
 scripts/              build helpers
 ```
 
 There is no `hooks/` folder because the code has no custom hooks yet.
+
+## How it compares
+
+Checked against each project's own README on December 7, 2026. This is a map of what each one is, not a ranking.
+
+|                   | Takt                           | [HyperFrames](https://github.com/heygen-com/hyperframes) | [OpenFilm](https://github.com/openfilm/openfilm) | [LosslessCut](https://github.com/mifi/lossless-cut) |
+| ----------------- | ------------------------------ | -------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------- |
+| You start from    | A written brief and your media | HTML files with data attributes                          | A coding agent that makes the film               | A video file to trim                                |
+| Runs in           | The browser                    | Node 22.19 or newer, headless Chrome, FFmpeg             | A desktop app or your coding agent               | A desktop app                                       |
+| Needs an AI agent | No                             | Built for agents                                         | Yes                                              | No                                                  |
+| Licence           | MIT                            | Apache 2.0                                               | MIT                                              | GPL 2.0                                             |
+
+Takt is smaller than all three. It makes short branded films from a brief and does not edit arbitrary timelines.
 
 ## Tests
 

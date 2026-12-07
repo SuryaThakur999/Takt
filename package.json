@@ -13,7 +13,8 @@
     "lint": "oxlint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "demos": "node scripts/make-demos.mjs"
+    "demos": "node scripts/make-demos.mjs",
+    "walkthrough": "node scripts/make-walkthrough.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.0",
