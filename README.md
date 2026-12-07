@@ -20,11 +20,11 @@
 
 <p align="center"><sub><a href="#what-it-does">What it does</a> · <a href="#how-it-works">How it works</a> · <a href="#examples">Examples</a> · <a href="#quick-start">Quick start</a> · <a href="#how-it-compares">Compare</a> · <a href="#structure">Structure</a> · <a href="#known-limits">Known limits</a> · <a href="#license">License</a></sub></p>
 
-<p align="center">
-  <a href="examples/films/takt-demo.mp4"><img src="assets/hero.gif" alt="An 18 second film Takt exported: word cards, a forest clip with a caption, a spec card and an end card" width="720" /></a>
-  <br />
-  <sub>A real Takt export (click for the MP4). The forest clip is third-party sample footage, see <a href="#examples">Examples</a>.</sub>
-</p>
+<p align="center"><strong>Three Yoki films</strong>, supplied for the Takt demo. Select a preview to open its MP4.</p>
+
+| First film to latest | Blue gradient typography | Bold color typography |
+| --- | --- | --- |
+| [![Yoki: first film to latest](assets/yoki-first-film-to-latest.gif)](examples/films/yoki-first-film-to-latest.mp4) | [![Yoki: blue gradient typography](assets/yoki-blue-gradient-typography.gif)](examples/films/yoki-blue-gradient-typography.mp4) | [![Yoki: bold color typography](assets/yoki-bold-color-typography.gif)](examples/films/yoki-bold-color-typography.mp4) |
 
 ---
 
@@ -50,20 +50,17 @@ Under the hood the film goes plan, then render, then export, all in `src/lib`. [
 
 ## Examples
 
-`examples/films/` holds the original demo and three films Takt exported from one-line briefs, plus a screenshot of the editor for each.
+The three Yoki films above are the featured videos in this repository. Each preview links to its MP4 in `examples/films/`:
 
-| Brief                                                                       | File                   |
-| --------------------------------------------------------------------------- | ---------------------- |
-| A calm film for my cafe Aurel, 15 seconds                                   | `aurel-cafe.mp4`       |
-| A calm film for Blue Door Coffee Roasters, 15 seconds                       | `blue-door-coffee.mp4` |
-| A bright, energetic film for Mint Studio, a small design studio, 12 seconds | `mint-studio.mp4`      |
+| Video | MP4 |
+| --- | --- |
+| First film to latest | [`yoki-first-film-to-latest.mp4`](examples/films/yoki-first-film-to-latest.mp4) |
+| Blue gradient typography | [`yoki-blue-gradient-typography.mp4`](examples/films/yoki-blue-gradient-typography.mp4) |
+| Bold color typography | [`yoki-bold-color-typography.mp4`](examples/films/yoki-bold-color-typography.mp4) |
 
-`takt-demo.mp4` is the first demo Takt exported, with real footage: 18 seconds, 1920x1080, H.264 and AAC. Its picture clips are third-party samples, not footage made for Takt:
+These are supplied Yoki films, not exports made by Takt. The original Takt demo is preserved at [`examples/archive/takt-demo-original.mp4`](examples/archive/takt-demo-original.mp4), with its old preview at [`assets/takt-demo-original.gif`](assets/takt-demo-original.gif). It is archived and is no longer the featured demo.
 
-- The forest scene appears to be from Big Buck Bunny ((c) Blender Foundation, [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)). I identified it by how it looks and have not confirmed the source.
-- The jellyfish and sea clips are sample clips of unverified origin. The jellyfish one carries a watermark with a web address. They are not Takt-made footage and I have not confirmed their licences.
-
-Two things to know before you watch them. The footage is generated colour fields made with ffmpeg (`examples/footage/`), not camera work, so these show the planning, text and timing and not what real clips look like. And Takt exported them at 1280x720 with Opus audio, because headless Chrome has no AAC encoder. The files here are those exports re-encoded with ffmpeg to 1920x1080 H.264 (High profile, CRF 14) with AAC audio at 256 kbps, so they play on iPhone and in QuickTime. The 1080p is an upscale of the 720p picture. `npm run demos` rebuilds the raw exports; the re-encode is one ffmpeg command per file.
+The editor-generated examples from one-line briefs remain in `examples/films/`: `aurel-cafe.mp4`, `blue-door-coffee.mp4`, and `mint-studio.mp4`, with an editor screenshot for each. Their abstract footage is generated with ffmpeg (`examples/footage/`), not camera work. Those show Takt's planning, text and timing, not what real clips look like. Their original exports were 1280x720 with Opus audio; the checked-in versions were re-encoded to 1920x1080 H.264 with AAC, so the 1080p picture is an upscale. `npm run demos` rebuilds these three generated examples.
 
 ## Quick start
 
