@@ -1,0 +1,621 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "TaktStyleRecipe v0.2.1",
+ "description": "One Apple-film observation set (the 13-field DNA rows) is distilled into many recipes. A recipe is a reusable, content-free style: scenes are slots, not copy. No Apple footage or text is stored.",
+ "type": "object",
+ "required": [
+  "recipe_id",
+  "name",
+  "version",
+  "derived_from",
+  "canvas",
+  "palette",
+  "type_system",
+  "easings",
+  "scene_templates",
+  "transitions",
+  "audio",
+  "rhythm",
+  "provenance"
+ ],
+ "properties": {
+  "recipe_id": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "version": {
+   "type": "string"
+  },
+  "derived_from": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "film",
+     "dna_row_ids"
+    ],
+    "properties": {
+     "film": {
+      "type": "string"
+     },
+     "dna_row_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "weight": {
+      "type": [
+       "number",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "canvas": {
+   "type": "object",
+   "properties": {
+    "w": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "h": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "fps": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "aspect": {
+     "type": "string"
+    }
+   }
+  },
+  "palette": {
+   "type": "object",
+   "properties": {
+    "bg": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "text": {
+     "type": "string"
+    },
+    "accent": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "grade": {
+     "type": "string"
+    },
+    "slots": {
+     "type": "object",
+     "description": "named colour roles filled from the brand kit"
+    },
+    "hue_cycling": {
+     "const": false
+    }
+   }
+  },
+  "type_system": {
+   "type": "object",
+   "properties": {
+    "font_stack": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "sizes_px_1080": {
+     "type": "object"
+    },
+    "weights": {
+     "type": "array"
+    },
+    "entrance": {
+     "enum": [
+      "hard_word_cards",
+      "type_on_chars_4f",
+      "letter_stagger",
+      "word_stagger",
+      "line_fade",
+      "mask_wipe",
+      "type_on_cursor",
+      "build_teardown",
+      "slide_fade_caption",
+      "none",
+      "unresolved",
+      "pop_1f",
+      "typed_realtime",
+      "ticker_scroll",
+      "cut_in_1f"
+     ]
+    },
+    "stagger_s_per_char": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "cursor": {
+     "type": "object",
+     "properties": {
+      "color": {
+       "type": "string"
+      },
+      "shape": {
+       "type": "string"
+      }
+     }
+    },
+    "entrance_options": {
+     "type": "array"
+    }
+   }
+  },
+  "easings": {
+   "type": "object",
+   "description": "named curves reused by scenes",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "kind"
+    ],
+    "properties": {
+     "kind": {
+      "enum": [
+       "cubic_bezier",
+       "spring",
+       "linear",
+       "step"
+      ]
+     },
+     "p": {
+      "type": "array",
+      "items": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "stiffness": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "damping": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "measured": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "scene_templates": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "role",
+     "duration_s",
+     "slots",
+     "tracks"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "role": {
+      "enum": [
+       "hook",
+       "statement",
+       "word_cards",
+       "montage",
+       "proof_block",
+       "hero_reveal",
+       "held_take",
+       "spec_card",
+       "screen_scene",
+       "feature_callout",
+       "restatement",
+       "black_beat",
+       "closing_lockup",
+       "hero_number",
+       "zoom_detail",
+       "chip_event",
+       "comparison",
+       "product_shot",
+       "art_motion"
+      ]
+     },
+     "duration_s": {
+      "type": "object",
+      "properties": {
+       "min": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "typical": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "max": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      }
+     },
+     "slots": {
+      "type": "object",
+      "description": "text/number/image/icon slots with limits",
+      "additionalProperties": {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "enum": [
+          "text",
+          "number",
+          "image",
+          "icon",
+          "video",
+          "color"
+         ]
+        },
+        "max_chars": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "required": {
+         "type": "boolean"
+        }
+       }
+      }
+     },
+     "tracks": {
+      "type": "array",
+      "description": "keyframed element animations",
+      "items": {
+       "type": "object",
+       "required": [
+        "element",
+        "t0_s",
+        "t1_s",
+        "property",
+        "easing"
+       ],
+       "properties": {
+        "element": {
+         "type": "string"
+        },
+        "t0_s": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "t1_s": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "property": {
+         "enum": [
+          "opacity",
+          "x",
+          "y",
+          "scale",
+          "blur",
+          "color",
+          "width",
+          "mask",
+          "count_up",
+          "letter_reveal"
+         ]
+        },
+        "from": {},
+        "to": {},
+        "easing": {
+         "type": "string"
+        },
+        "confidence": {
+         "enum": [
+          "measured_fresh",
+          "measured_earlier_quoted",
+          "measured_ramp",
+          "mixed_study_partition_fresh_metrics",
+          "official_caption",
+          "read_from_study",
+          "observed_visual",
+          "inferred",
+          "interpretation",
+          "unknown"
+         ]
+        }
+       }
+      }
+     },
+     "camera": {
+      "type": "object",
+      "properties": {
+       "move": {
+        "enum": [
+         "static",
+         "push_in",
+         "pull_back",
+         "pan",
+         "whip"
+        ]
+       },
+       "scale_from": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "scale_to": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "easing": {
+        "type": "string"
+       }
+      }
+     },
+     "audio_cues": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "t_s": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "cue": {
+         "type": "string"
+        },
+        "gain_db": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "transitions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "from": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "cut",
+       "hard_cut",
+       "match_cut",
+       "morph",
+       "content_bridge",
+       "black_beat_1f",
+       "flash_1f",
+       "blur_swap_1f",
+       "swap_1f",
+       "punch_reframe",
+       "in_shot_transformation",
+       "wipe",
+       "fade",
+       "dissolve",
+       "push",
+       "match_zoom",
+       "dip"
+      ]
+     },
+     "duration_s": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "easing": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "audio": {
+   "type": "object",
+   "properties": {
+    "music": {
+     "type": "string"
+    },
+    "loudness_lufs": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "silence_policy": {
+     "type": "string"
+    },
+    "sfx": {
+     "type": "array"
+    },
+    "vo": {
+     "type": "object",
+     "properties": {
+      "pace_wpm": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tone": {
+       "type": "string"
+      }
+     }
+    },
+    "measured": {
+     "type": "boolean"
+    },
+    "listened": {
+     "type": "boolean",
+     "description": "false unless a human or verified model actually heard it"
+    }
+   }
+  },
+  "rhythm": {
+   "type": "object",
+   "properties": {
+    "cuts_per_min": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "avg_shot_s": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "max_static_hold_s": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Optional validator. Origin: a memory paraphrase scoped to the Yoki long film (2026-11-17), not his exact words and not a general rule. Off by default."
+    },
+    "beats": {
+     "type": "array",
+     "items": {
+      "type": [
+       "number",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "constraints": {
+   "type": "object",
+   "properties": {
+    "no_words_on_art_scenes": {
+     "type": "boolean"
+    },
+    "no_repeat_text_shown_on_device": {
+     "type": "boolean"
+    },
+    "no_sparkles": {
+     "type": "boolean"
+    },
+    "keep_user_copy_verbatim": {
+     "type": "boolean"
+    }
+   }
+  },
+  "provenance": {
+   "type": "object",
+   "required": [
+    "source_files",
+    "status"
+   ],
+   "properties": {
+    "source_files": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "status": {
+     "enum": [
+      "measured",
+      "read_from_study",
+      "inferred",
+      "mixed"
+     ]
+    },
+    "notes": {
+     "type": "string"
+    }
+   }
+  },
+  "open_conflicts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string"
+     },
+     "encoded": {
+      "const": false
+     }
+    }
+   }
+  },
+  "evidence_refs": {
+   "type": "object",
+   "description": "row_uid lists or query hints into apple_dna_corpus_v1.jsonl.gz",
+   "additionalProperties": true
+  },
+  "recipe_kind": {
+   "enum": [
+    "preset",
+    "module",
+    "film_profile",
+    "reference",
+    "variant_rule"
+   ]
+  },
+  "resolved_conflicts": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  }
+ }
+}

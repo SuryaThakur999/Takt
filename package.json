@@ -1,0 +1,49 @@
+{
+  "name": "takt",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:single": "SINGLE_FILE=1 vite build && node scripts/package-single.mjs",
+    "preview": "vite preview",
+    "test": "node tests/run.mjs",
+    "test:unit": "node tests/run.mjs --unit",
+    "lint": "oxlint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "demos": "node scripts/make-demos.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "mediabunny": "^1.66.5",
+    "motion": "^14.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "wavesurfer.js": "^8.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "esbuild": "^0.28.2",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.10.1",
+    "puppeteer-core": "^25.19.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "description": "Takt: describe a short film in plain words and get an editable plan and a local MP4 export. Runs fully in the browser.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuryaThakur999/Takt.git"
+  }
+}

@@ -1,0 +1,2956 @@
+{
+ "library_version": "0.3",
+ "schema": "takt-style-recipe.schema.v0.2.json",
+ "film_profiles": [
+  {
+   "film": 1,
+   "name": "Mac mini",
+   "frames": 909,
+   "fps": 23.976,
+   "duration_s": 37.913,
+   "shots": 2,
+   "avg_shot_s": 18.956,
+   "boundaries": "1 hard cut (f857 match cut on logo)",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 2,
+   "name": "MacBook Air",
+   "frames": 1080,
+   "fps": 23.976,
+   "duration_s": 45.045,
+   "shots": 17,
+   "avg_shot_s": 2.65,
+   "boundaries": "16 hard cuts",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 3,
+   "name": "AirPods Pro 3",
+   "frames": 1286,
+   "fps": 30.0,
+   "duration_s": 42.867,
+   "shots": 15,
+   "avg_shot_s": 2.858,
+   "boundaries": "14 boundaries",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 4,
+   "name": "iPad Air",
+   "frames": 1553,
+   "fps": 23.976,
+   "duration_s": 64.773,
+   "shots": 35,
+   "avg_shot_s": 1.851,
+   "boundaries": "34 boundaries",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 5,
+   "name": "iPhone 17e",
+   "frames": 1628,
+   "fps": 23.976,
+   "duration_s": 67.901,
+   "shots": 84,
+   "avg_shot_s": 0.808,
+   "boundaries": "83 cuts",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": "0.584 (measured, v3 shots.json, quoted in v5.1)"
+  },
+  {
+   "film": 6,
+   "name": "iPad mini",
+   "frames": 1805,
+   "fps": 23.976,
+   "duration_s": 75.284,
+   "shots": 22,
+   "avg_shot_s": 3.422,
+   "boundaries": "12 hard cuts + 9 seamless transitions",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": "3.17 (measured, quoted in v5.1)"
+  },
+  {
+   "film": 7,
+   "name": "Mac Studio",
+   "frames": 1860,
+   "fps": 23.976,
+   "duration_s": 77.578,
+   "shots": 55,
+   "avg_shot_s": 1.411,
+   "boundaries": "54 boundaries",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 8,
+   "name": "iPhone 18 Pro",
+   "frames": 4133,
+   "fps": 23.976,
+   "duration_s": 172.381,
+   "shots": 128,
+   "avg_shot_s": 1.347,
+   "boundaries": "125 hard + 1 match + 1 morph",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 9,
+   "name": "iPhone Air",
+   "frames": 4337,
+   "fps": 29.97,
+   "duration_s": 144.711,
+   "shots": 41,
+   "avg_shot_s": 3.53,
+   "boundaries": "40 boundaries",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 10,
+   "name": "Apple HomeView",
+   "frames": 4496,
+   "fps": 23.976,
+   "duration_s": 187.521,
+   "shots": 106,
+   "avg_shot_s": 1.769,
+   "boundaries": "104 hard + 1 fade",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 11,
+   "name": "MacBook Neo",
+   "frames": 5315,
+   "fps": 23.976,
+   "duration_s": 221.68,
+   "shots": 50,
+   "avg_shot_s": 4.434,
+   "boundaries": "4 hard cuts + 45 continuous in-shot transitions",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  },
+  {
+   "film": 12,
+   "name": "iPhone Duo",
+   "frames": 5442,
+   "fps": 29.97,
+   "duration_s": 181.582,
+   "shots": 55,
+   "avg_shot_s": 3.301,
+   "boundaries": "18 hard cuts + 36 continuous in-shot transitions",
+   "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+   "median_shot_s_stated_by_study": null
+  }
+ ],
+ "typography_measured_v1": {
+  "source": "agent 7, OCR at 1080p, 2026-12-02; measured films 1, 3, 7 ONLY",
+  "coverage_gap": "films 2,4,5,6,8,9,10,11,12 NOT measured (fresh agent to follow)",
+  "key_facts": [
+   "Mac mini titles appear fully in one frame (f802, f813), then scale x1.16-1.19 over ~53f, partly camera motion",
+   "95 of 205 tracked words enter as hard cuts (<=2 frames); the rest ramp over 3-14 frames (fade/slide/scale not separated)",
+   "AirPods words enter one after another: f134-141, f361-363, f604-611 (sequential_word_entry)",
+   "easing fits: 53 GOOD (norm rmse<0.03) / 34 FAIR / 36 POOR; GOOD fits mostly expoOut family; long drifts fit expo-out-like curves, not clean entrance eases",
+   "font IDs low confidence: Inter 500-600 closest free face on Mac mini (IoU 0.81) and AirPods (0.78); Mac Studio condensed face UNIDENTIFIED (IoU 0.35); Apple SF not in the free set",
+   "per-letter timing NOT measured (word-level OCR); small gray legal lines missed by OCR; colors not extracted"
+  ]
+ },
+ "sound_layer_spec": "takt-sound-layer-spec-v0.1.md (agent 9: classes, loudness targets, ending_duck_db, cut-sync, tempo/key estimates; DSP only)",
+ "recipes": [
+  {
+   "recipe_id": "hero_reveal",
+   "name": "Hero Reveal",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "1 Mac mini",
+     "dna_row_ids": [
+      "dna003153",
+      "dna003154"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "11 MacBook Neo",
+     "dna_row_ids": [],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000",
+     "#F2F2F4"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "2-3 accents chosen up front; grade stable in a shot",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui"
+    ],
+    "sizes_px_1080": {},
+    "weights": [
+     800
+    ],
+    "entrance": "pop_1f",
+    "entrance_options": [
+     "pop_1f (films 1-2: titles appear on a single frame, measured)",
+     "type_on_chars_4f (Neo f5105-5109, quoted from v5.1)",
+     "typed_realtime (Air only: Great ideas / start here f813-853, ~58 ms per char, irregular, with caret; frame-quantised at 23.976 fps)"
+    ],
+    "stagger_s_per_char": null,
+    "measured_title_behavior": "film 1 OCR 1080p (agent 7): titles pop on in ONE frame, then drift + scale x1.16-1.19 over ~53 frames with smooth deceleration; the drift is PARTLY the scene camera, not a separate text animation; GOOD fits only (norm rmse<0.03), expoOut family, never Apple's curve"
+   },
+   "rhythm": {
+    "cuts_per_min": 1.6,
+    "avg_shot_s": null,
+    "beats": [],
+    "note": "Mac mini 1 cut / 37.9 s; Neo 4 hard cuts / 221.7 s (+45 in-shot). Cut only on energy change."
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [
+    {
+     "from": "held_take",
+     "to": "energy_change",
+     "kind": "in_shot_transformation",
+     "duration_s": 0.5,
+     "easing": "morph_in_out"
+    },
+    {
+     "from": "*",
+     "to": "*",
+     "kind": "blur_swap_1f",
+     "duration_s": 0.042,
+     "easing": "cubic_bezier"
+    }
+   ],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": []
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     1,
+     11
+    ],
+    "profiles": [
+     {
+      "film": 1,
+      "name": "Mac mini",
+      "frames": 909,
+      "fps": 23.976,
+      "duration_s": 37.913,
+      "shots": 2,
+      "avg_shot_s": 18.956,
+      "boundaries": "1 hard cut (f857 match cut on logo)",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 11,
+      "name": "MacBook Neo",
+      "frames": 5315,
+      "fps": 23.976,
+      "duration_s": 221.68,
+      "shots": 50,
+      "avg_shot_s": 4.434,
+      "boundaries": "4 hard cuts + 45 continuous in-shot transitions",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "opening",
+     "role": "hero_reveal",
+     "duration_s": {
+      "typical": 5
+     },
+     "slots": {
+      "product": {
+       "kind": "image",
+       "required": true
+      }
+     },
+     "tracks": [
+      {
+       "element": "product",
+       "t0_s": 0.5,
+       "t1_s": 2.0,
+       "property": "x",
+       "from": null,
+       "to": null,
+       "easing": "drift",
+       "confidence": "measured_fresh"
+      }
+     ],
+     "note": "bright pale-gray stage, hand slides device in (Mini f13-49 = 0.5-2.0 s), hand-held chip graphic lowered f93-127. Frame ranges measured by agent 1; easing unknown."
+    },
+    {
+     "id": "held_take",
+     "role": "held_take",
+     "duration_s": {
+      "min": 8,
+      "typical": 20,
+      "max": 38
+     },
+     "slots": {
+      "product": {
+       "kind": "image",
+       "required": true
+      }
+     },
+     "tracks": [
+      {
+       "element": "camera",
+       "t0_s": 0,
+       "t1_s": 20,
+       "property": "scale",
+       "from": 1.0,
+       "to": 1.04,
+       "easing": "drift",
+       "confidence": "interpretation"
+      },
+      {
+       "element": "product",
+       "t0_s": 0,
+       "t1_s": null,
+       "property": "color",
+       "from": null,
+       "to": null,
+       "easing": "morph_in_out",
+       "confidence": "read_from_study"
+      }
+     ]
+    },
+    {
+     "id": "energy_change",
+     "role": "proof_block",
+     "duration_s": {
+      "typical": 8
+     },
+     "slots": {
+      "media": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ],
+   "resolved_conflicts": [
+    {
+     "id": "MINI-OPEN",
+     "status": "resolved by measurement and visual inspection (agent 1, round 2)",
+     "resolution": "Mac mini opens on a bright pale-gray stage; a real hand slides the device in (f13-49) and lowers a hand-held M6 chip graphic onto it (f93-127). The study D1 \"dark void\" opening was wrong; D2 was right.",
+     "evidence": "fresh luma ~190 at f6 + contact-sheet inspection by agent 1; labels: measured_fresh + observed_visual",
+     "encoded": true
+    }
+   ]
+  },
+  {
+   "recipe_id": "word_volley",
+   "name": "Word Volley",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "5 iPhone 17e",
+     "dna_row_ids": [
+      "dna018478",
+      "dna018479",
+      "dna013002",
+      "dna013009"
+     ],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui"
+    ],
+    "sizes_px_1080": {
+     "keyword_scale_vs_qualifier": "3-6x"
+    },
+    "weights": [
+     800
+    ],
+    "entrance": "hard_word_cards"
+   },
+   "rhythm": {
+    "cuts_per_min": 73.3,
+    "avg_shot_s": 0.808,
+    "beats": [],
+    "note": "17e: 84 shots / 83 cuts in 67.9 s. Median shot 0.584 s measured (study)."
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [
+    {
+     "from": "volley",
+     "to": "montage",
+     "kind": "hard_cut",
+     "duration_s": 0
+    },
+    {
+     "from": "montage",
+     "to": "restatement",
+     "kind": "black_beat_1f",
+     "duration_s": 0.042
+    }
+   ],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": [],
+    "lock_ratio": 0.67,
+    "onset_window_ms": 100,
+    "note": "56/83 cuts within onset window in 17e (earlier pass). Creative choice, not a rule."
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     5
+    ],
+    "profiles": [
+     {
+      "film": 5,
+      "name": "iPhone 17e",
+      "frames": 1628,
+      "fps": 23.976,
+      "duration_s": 67.901,
+      "shots": 84,
+      "avg_shot_s": 0.808,
+      "boundaries": "83 cuts",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": "0.584 (measured, v3 shots.json, quoted in v5.1)"
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "volley",
+     "role": "word_cards",
+     "duration_s": {
+      "typical": 1.8
+     },
+     "slots": {
+      "words": {
+       "kind": "text",
+       "max_chars": 12
+      }
+     },
+     "tracks": [
+      {
+       "element": "card",
+       "t0_s": 0,
+       "t1_s": 0.584,
+       "property": "opacity",
+       "from": null,
+       "to": null,
+       "easing": "cut",
+       "confidence": "read_from_study"
+      }
+     ],
+     "card_s": 0.584
+    },
+    {
+     "id": "montage",
+     "role": "montage",
+     "duration_s": {
+      "typical": 4.5
+     },
+     "slots": {
+      "clips": {
+       "kind": "video"
+      }
+     },
+     "tracks": [],
+     "shot_s": 0.9
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": "spec_slam",
+   "name": "Spec Slam",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "7 Mac Studio",
+     "dna_row_ids": [
+      "dna018678",
+      "dna018679"
+     ],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "ui-monospace"
+    ],
+    "sizes_px_1080": {
+     "keyword_scale_vs_qualifier": "3-6x"
+    },
+    "weights": [
+     800
+    ],
+    "entrance": "hard_word_cards"
+   },
+   "rhythm": {
+    "cuts_per_min": 41.8,
+    "avg_shot_s": 1.411,
+    "beats": []
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [
+    {
+     "from": "slam",
+     "to": "slam",
+     "kind": "hard_cut",
+     "duration_s": 0
+    }
+   ],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": []
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     7
+    ],
+    "profiles": [
+     {
+      "film": 7,
+      "name": "Mac Studio",
+      "frames": 1860,
+      "fps": 23.976,
+      "duration_s": 77.578,
+      "shots": 55,
+      "avg_shot_s": 1.411,
+      "boundaries": "54 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "slam",
+     "role": "spec_card",
+     "duration_s": {
+      "typical": 1.2
+     },
+     "slots": {
+      "keyword": {
+       "kind": "text"
+      },
+      "qualifier": {
+       "kind": "text"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "proof",
+     "role": "proof_block",
+     "duration_s": {
+      "typical": 9
+     },
+     "slots": {
+      "media": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": "screen_story",
+   "name": "Screen Story",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "2 MacBook Air",
+     "dna_row_ids": [
+      "dna003198",
+      "dna003199"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "4 iPad Air",
+     "dna_row_ids": [],
+     "weight": 1.0
+    },
+    {
+     "film": "10 Apple HomeView",
+     "dna_row_ids": [
+      "dna027658",
+      "dna027659"
+     ],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui",
+     "-apple-system",
+     "Helvetica Neue",
+     "Arial"
+    ],
+    "sizes_px_1080": {
+     "keyword_scale_vs_qualifier": "3-6x"
+    },
+    "weights": [
+     800,
+     500
+    ],
+    "entrance": "none"
+   },
+   "rhythm": {
+    "cuts_per_min": 33.6,
+    "avg_shot_s": 1.769,
+    "beats": [],
+    "note": "HomeView: 105 boundaries / 187 s (~1 per 1.8 s). Air avg shot 2.65 s, iPad Air 1.85 s."
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [
+    {
+     "from": "screen",
+     "to": "screen",
+     "kind": "content_bridge",
+     "duration_s": 0,
+     "easing": "cut"
+    }
+   ],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": []
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false,
+    "content_bridge_requires_match_within_pct_frame_width": 4
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     2,
+     4,
+     10
+    ],
+    "profiles": [
+     {
+      "film": 2,
+      "name": "MacBook Air",
+      "frames": 1080,
+      "fps": 23.976,
+      "duration_s": 45.045,
+      "shots": 17,
+      "avg_shot_s": 2.65,
+      "boundaries": "16 hard cuts",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 4,
+      "name": "iPad Air",
+      "frames": 1553,
+      "fps": 23.976,
+      "duration_s": 64.773,
+      "shots": 35,
+      "avg_shot_s": 1.851,
+      "boundaries": "34 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 10,
+      "name": "Apple HomeView",
+      "frames": 4496,
+      "fps": 23.976,
+      "duration_s": 187.521,
+      "shots": 106,
+      "avg_shot_s": 1.769,
+      "boundaries": "104 hard + 1 fade",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "screen",
+     "role": "screen_scene",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "screen": {
+       "kind": "image",
+       "required": true
+      }
+     },
+     "tracks": [
+      {
+       "element": "screen_content",
+       "t0_s": 0,
+       "t1_s": 3,
+       "property": "opacity",
+       "from": null,
+       "to": null,
+       "easing": "cut",
+       "confidence": "read_from_study"
+      }
+     ]
+    },
+    {
+     "id": "callout",
+     "role": "feature_callout",
+     "duration_s": {
+      "min": 1.5,
+      "typical": 2.2,
+      "max": 3
+     },
+     "slots": {
+      "caption": {
+       "kind": "text",
+       "max_chars": 32
+      }
+     },
+     "tracks": [
+      {
+       "element": "caption",
+       "t0_s": 0,
+       "t1_s": 0.3,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      },
+      {
+       "element": "caption",
+       "t0_s": 0,
+       "t1_s": 0.3,
+       "property": "y",
+       "from": 18,
+       "to": 0,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      },
+      {
+       "element": "caption",
+       "t0_s": 2.0,
+       "t1_s": 2.2,
+       "property": "opacity",
+       "from": 1,
+       "to": 0,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ],
+     "observed_alternative": "iPhone Air lower-third credit: fade in f120-143 (0.80 s, linear fit R2 0.985, 24 samples), hold to ~f236, fade out f237-244 (0.27 s, linear, R2 0.90, only 8 samples). Opacity measured via region luma. Measured, agent 5."
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ],
+   "type_notes": [
+    "HomeView \"Control your smart home\" typewriter f2711-2751: text width 76 -> ~538 px; a stepwise reveal, the ease-in fit (R2 0.87, weak) is not meaningful. Measured per-frame steps are in the corpus rows."
+   ]
+  },
+  {
+   "recipe_id": "build_teardown",
+   "name": "Build and Teardown",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "3 AirPods Pro 3",
+     "dna_row_ids": [],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui"
+    ],
+    "sizes_px_1080": {},
+    "weights": [
+     800
+    ],
+    "entrance": "build_teardown"
+   },
+   "rhythm": {
+    "cuts_per_min": 19.6,
+    "avg_shot_s": 2.858,
+    "beats": []
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": []
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     3
+    ],
+    "profiles": [
+     {
+      "film": 3,
+      "name": "AirPods Pro 3",
+      "frames": 1286,
+      "fps": 30.0,
+      "duration_s": 42.867,
+      "shots": 15,
+      "avg_shot_s": 2.858,
+      "boundaries": "14 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "build",
+     "role": "statement",
+     "duration_s": {
+      "typical": 2
+     },
+     "slots": {
+      "sentence": {
+       "kind": "text",
+       "max_chars": 60,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "proof",
+     "role": "montage",
+     "duration_s": {
+      "typical": 6
+     },
+     "slots": {
+      "clips": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "teardown",
+     "role": "statement",
+     "duration_s": {
+      "typical": 2
+     },
+     "slots": {
+      "sentence": {
+       "kind": "text"
+      }
+     },
+     "tracks": [
+      {
+       "element": "sentence",
+       "t0_s": 0,
+       "t1_s": 2,
+       "property": "letter_reveal",
+       "from": 1,
+       "to": 0,
+       "easing": "cut",
+       "confidence": "read_from_study"
+      }
+     ],
+     "note": "exact reverse of the build path (R-TYP-02)"
+    }
+   ]
+  },
+  {
+   "recipe_id": "dense_music_led",
+   "name": "Dense Music-Led Montage",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "8 iPhone 18 Pro",
+     "dna_row_ids": [
+      "dna019646",
+      "dna019647"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "9 iPhone Air",
+     "dna_row_ids": [
+      "dna027617",
+      "dna027618"
+     ],
+     "weight": 0.5
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui",
+     "-apple-system",
+     "Helvetica Neue",
+     "Arial"
+    ],
+    "sizes_px_1080": {
+     "keyword_scale_vs_qualifier": "3-6x"
+    },
+    "weights": [
+     800,
+     500
+    ],
+    "entrance": "none"
+   },
+   "rhythm": {
+    "cuts_per_min": 44.2,
+    "avg_shot_s": 1.347,
+    "beats": [],
+    "note": "18 Pro 127 cuts / 172.4 s, alternating long-take and volley"
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [
+    {
+     "from": "*",
+     "to": "*",
+     "kind": "hard_cut",
+     "duration_s": 0
+    },
+    {
+     "from": "volley",
+     "to": "long_take",
+     "kind": "black_beat_1f",
+     "duration_s": 0.042
+    }
+   ],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": [],
+    "lock_ratio": 0.67,
+    "note": "90/127 cuts near onsets in 18 Pro (earlier pass)"
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     8,
+     9
+    ],
+    "profiles": [
+     {
+      "film": 8,
+      "name": "iPhone 18 Pro",
+      "frames": 4133,
+      "fps": 23.976,
+      "duration_s": 172.381,
+      "shots": 128,
+      "avg_shot_s": 1.347,
+      "boundaries": "125 hard + 1 match + 1 morph",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 9,
+      "name": "iPhone Air",
+      "frames": 4337,
+      "fps": 29.97,
+      "duration_s": 144.711,
+      "shots": 41,
+      "avg_shot_s": 3.53,
+      "boundaries": "40 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "volley",
+     "role": "montage",
+     "duration_s": {
+      "typical": 30
+     },
+     "slots": {
+      "clips": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "long_take",
+     "role": "held_take",
+     "duration_s": {
+      "typical": 8
+     },
+     "slots": {
+      "clip": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": "narrative",
+   "name": "Narrative Montage",
+   "recipe_kind": "preset",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "6 iPad mini",
+     "dna_row_ids": [
+      "dna018561",
+      "dna018562",
+      "dna013134",
+      "dna013142"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "10 Apple HomeView",
+     "dna_row_ids": [
+      "dna027658",
+      "dna027659"
+     ],
+     "weight": 0.5
+    },
+    {
+     "film": "5 iPhone 17e",
+     "dna_row_ids": [
+      "dna018478",
+      "dna018479",
+      "dna013002",
+      "dna013009"
+     ],
+     "weight": 0.3
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui",
+     "-apple-system",
+     "Helvetica Neue",
+     "Arial"
+    ],
+    "sizes_px_1080": {
+     "keyword_scale_vs_qualifier": "3-6x"
+    },
+    "weights": [
+     800,
+     500
+    ],
+    "entrance": "none"
+   },
+   "rhythm": {
+    "cuts_per_min": 16.7,
+    "avg_shot_s": 3.422,
+    "beats": [],
+    "note": "cuts_per_min = (shots-1)/duration*60 for iPad mini (12 hard cuts + 9 seamless transitions counted as shots 22). Median shot 3.17 s (study measured)."
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": []
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false,
+    "notes": [
+     "iPad mini LED ticker (f1400-1455): text SCROLLS right to left in; letters do not accrue (correction from round 2). Entrance = ticker_scroll, not typing."
+    ]
+   },
+   "open_conflicts": [],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     6,
+     10,
+     5
+    ],
+    "profiles": [
+     {
+      "film": 6,
+      "name": "iPad mini",
+      "frames": 1805,
+      "fps": 23.976,
+      "duration_s": 75.284,
+      "shots": 22,
+      "avg_shot_s": 3.422,
+      "boundaries": "12 hard cuts + 9 seamless transitions",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": "3.17 (measured, quoted in v5.1)"
+     },
+     {
+      "film": 10,
+      "name": "Apple HomeView",
+      "frames": 4496,
+      "fps": 23.976,
+      "duration_s": 187.521,
+      "shots": 106,
+      "avg_shot_s": 1.769,
+      "boundaries": "104 hard + 1 fade",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 5,
+      "name": "iPhone 17e",
+      "frames": 1628,
+      "fps": 23.976,
+      "duration_s": 67.901,
+      "shots": 84,
+      "avg_shot_s": 0.808,
+      "boundaries": "83 cuts",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": "0.584 (measured, v3 shots.json, quoted in v5.1)"
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "hook",
+     "role": "hook",
+     "duration_s": {
+      "min": 2,
+      "typical": 4,
+      "max": 5
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "scene",
+     "role": "proof_block",
+     "duration_s": {
+      "typical": 3.2
+     },
+     "slots": {
+      "media": {
+       "kind": "video"
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "caption",
+     "role": "feature_callout",
+     "duration_s": {
+      "typical": 2.2
+     },
+     "slots": {
+      "caption": {
+       "kind": "text"
+      }
+     },
+     "tracks": [
+      {
+       "element": "caption",
+       "t0_s": 0,
+       "t1_s": 0.3,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    },
+    {
+     "id": "restatement",
+     "role": "restatement",
+     "duration_s": {
+      "typical": 3
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40
+      }
+     },
+     "tracks": []
+    },
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text",
+       "required": false
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out_caption",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": "quiet_close",
+   "name": "Quiet Close (end-card module)",
+   "recipe_kind": "module",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "1 Mac mini",
+     "dna_row_ids": [
+      "dna003153",
+      "dna003154"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "2 MacBook Air",
+     "dna_row_ids": [
+      "dna003198",
+      "dna003199"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "3 AirPods Pro 3",
+     "dna_row_ids": [],
+     "weight": 1.0
+    },
+    {
+     "film": "4 iPad Air",
+     "dna_row_ids": [],
+     "weight": 1.0
+    },
+    {
+     "film": "5 iPhone 17e",
+     "dna_row_ids": [
+      "dna018478",
+      "dna018479",
+      "dna013002",
+      "dna013009"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "6 iPad mini",
+     "dna_row_ids": [
+      "dna018561",
+      "dna018562",
+      "dna013134",
+      "dna013142"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "7 Mac Studio",
+     "dna_row_ids": [
+      "dna018678",
+      "dna018679"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "8 iPhone 18 Pro",
+     "dna_row_ids": [
+      "dna019646",
+      "dna019647"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "9 iPhone Air",
+     "dna_row_ids": [
+      "dna027617",
+      "dna027618"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "10 Apple HomeView",
+     "dna_row_ids": [
+      "dna027658",
+      "dna027659"
+     ],
+     "weight": 1.0
+    },
+    {
+     "film": "11 MacBook Neo",
+     "dna_row_ids": [],
+     "weight": 1.0
+    },
+    {
+     "film": "12 iPhone Duo",
+     "dna_row_ids": [],
+     "weight": 1.0
+    }
+   ],
+   "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "fps": null,
+    "aspect": "16:9",
+    "note": "fps = project export fps, never hardcode frames (spec section 2)"
+   },
+   "palette": {
+    "bg": [
+     "#000000"
+    ],
+    "text": "#FFFFFF",
+    "accent": [],
+    "grade": "stable within a shot, resets at cuts",
+    "slots": {
+     "primary": "brand",
+     "secondary": "brand",
+     "tertiary": "brand"
+    },
+    "hue_cycling": false
+   },
+   "type_system": {
+    "font_stack": [
+     "Inter",
+     "system-ui"
+    ],
+    "sizes_px_1080": {},
+    "weights": [
+     700
+    ],
+    "entrance": "unresolved",
+    "entrance_options": [
+     "cut_in_1f (HomeView: f4353 is a ONE-frame hard cut to black, black through f4376, legal text appears in ONE frame at f4377, not a fade; measured, agent 5 round 2)",
+     "cut_in_1f (iPhone Air f4233 end-card swap is instant, no ramp; measured)",
+     "wipe_in (spec, from Duo f5321+) and letter-by-letter (Duo appendix f5320-5328): still in conflict, not asserted"
+    ]
+   },
+   "rhythm": {},
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "transitions": [],
+   "audio": {
+    "measured": true,
+    "listened": false,
+    "silence_policy": "music bed fades at end-card start, ~1s terminal silence (spec INTERPRETATION of measured 0.6-3.6s)",
+    "sfx": [],
+    "note": "measured films end 0.6-3.6s with silence; Duo end silence +3.6s, HomeView fade +6.1s (earlier pass)",
+    "ending_duck_db": {
+     "rule": "12/12 films end below body median; deltas -2.4 dB (AirPods, heartbeat bookends keep playing; counterexample to near-silent endings) to -159 dB (HomeView fade to floor); films 4,6,10,12 carry a digital-silence tail past picture",
+     "per_recipe_parameter": true,
+     "typical_range": [
+      -45,
+      -15
+     ],
+     "source": "takt-sound-layer-spec-v0.1.md (agent 9, measured 2026-12-02; DSP only, no listening)"
+    }
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "open_conflicts": [
+    {
+     "id": "DUO-END",
+     "summary": "Duo appendix says letter-by-letter end-card entrance f5320-5328. Style spec downgrades that (R-TYP-04) and says wipe-in from f5321. Unresolved. The recipe does not assert an entrance; the engine keeps its existing behavior until a visual check.",
+     "encoded": false
+    }
+   ],
+   "evidence_refs": {
+    "corpus": "apple_dna_corpus_v2.jsonl.gz",
+    "films": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "profiles": [
+     {
+      "film": 1,
+      "name": "Mac mini",
+      "frames": 909,
+      "fps": 23.976,
+      "duration_s": 37.913,
+      "shots": 2,
+      "avg_shot_s": 18.956,
+      "boundaries": "1 hard cut (f857 match cut on logo)",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 2,
+      "name": "MacBook Air",
+      "frames": 1080,
+      "fps": 23.976,
+      "duration_s": 45.045,
+      "shots": 17,
+      "avg_shot_s": 2.65,
+      "boundaries": "16 hard cuts",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 3,
+      "name": "AirPods Pro 3",
+      "frames": 1286,
+      "fps": 30.0,
+      "duration_s": 42.867,
+      "shots": 15,
+      "avg_shot_s": 2.858,
+      "boundaries": "14 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 4,
+      "name": "iPad Air",
+      "frames": 1553,
+      "fps": 23.976,
+      "duration_s": 64.773,
+      "shots": 35,
+      "avg_shot_s": 1.851,
+      "boundaries": "34 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 5,
+      "name": "iPhone 17e",
+      "frames": 1628,
+      "fps": 23.976,
+      "duration_s": 67.901,
+      "shots": 84,
+      "avg_shot_s": 0.808,
+      "boundaries": "83 cuts",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": "0.584 (measured, v3 shots.json, quoted in v5.1)"
+     },
+     {
+      "film": 6,
+      "name": "iPad mini",
+      "frames": 1805,
+      "fps": 23.976,
+      "duration_s": 75.284,
+      "shots": 22,
+      "avg_shot_s": 3.422,
+      "boundaries": "12 hard cuts + 9 seamless transitions",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": "3.17 (measured, quoted in v5.1)"
+     },
+     {
+      "film": 7,
+      "name": "Mac Studio",
+      "frames": 1860,
+      "fps": 23.976,
+      "duration_s": 77.578,
+      "shots": 55,
+      "avg_shot_s": 1.411,
+      "boundaries": "54 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 8,
+      "name": "iPhone 18 Pro",
+      "frames": 4133,
+      "fps": 23.976,
+      "duration_s": 172.381,
+      "shots": 128,
+      "avg_shot_s": 1.347,
+      "boundaries": "125 hard + 1 match + 1 morph",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 9,
+      "name": "iPhone Air",
+      "frames": 4337,
+      "fps": 29.97,
+      "duration_s": 144.711,
+      "shots": 41,
+      "avg_shot_s": 3.53,
+      "boundaries": "40 boundaries",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 10,
+      "name": "Apple HomeView",
+      "frames": 4496,
+      "fps": 23.976,
+      "duration_s": 187.521,
+      "shots": 106,
+      "avg_shot_s": 1.769,
+      "boundaries": "104 hard + 1 fade",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 11,
+      "name": "MacBook Neo",
+      "frames": 5315,
+      "fps": 23.976,
+      "duration_s": 221.68,
+      "shots": 50,
+      "avg_shot_s": 4.434,
+      "boundaries": "4 hard cuts + 45 continuous in-shot transitions",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     },
+     {
+      "film": 12,
+      "name": "iPhone Duo",
+      "frames": 5442,
+      "fps": 29.97,
+      "duration_s": 181.582,
+      "shots": 55,
+      "avg_shot_s": 3.301,
+      "boundaries": "18 hard cuts + 36 continuous in-shot transitions",
+      "source": "D1 v5.1 catalog + corpus ledger; duration = frames/fps; avg_shot_s computed here, not a study number",
+      "median_shot_s_stated_by_study": null
+     }
+    ],
+    "observed_ramps_films_5_6": "7 rows confidence=measured_ramp: film 5 legal fade f1593-1597 (S-shaped, 5 frames), title f1054-1061 (ease-out-like, ~7 f), stretch f362-377 (near-linear, ~15 f); film 6 logo grow f1679-1683 (ease-out-like ~5 f), 1-frame dips/hard cuts f1673, f1721, f1734. Global-luma ramps, curve family inferred, NOT fitted easings."
+   },
+   "provenance": {
+    "source_files": [
+     "apple-video-dna v5.1 (file-09128e35.pdf)",
+     "frame-grid findings (file-a157cf4e.pdf)",
+     "apple-motion-dna-style-spec md",
+     "fresh per-frame measurements from Apple public HLS (agents 1-7, 9)"
+    ],
+    "status": "mixed",
+    "notes": "Rhythm/structure from measured+study rows. Fonts, easings, colours are interpretation or unknown. Nothing here was listened to. Fitted curves: family + rmse only (GOOD fits, norm rmse<0.03); measured drifts on films 1/3/7 most often match the expoOut (.16,1,.3,1) family - corroborates the spec ease_out_slam FAMILY, still not an Apple-measured curve."
+   },
+   "scene_templates": [
+    {
+     "id": "end_card",
+     "role": "closing_lockup",
+     "duration_s": {
+      "min": 2,
+      "typical": 3
+     },
+     "slots": {
+      "wordmark": {
+       "kind": "text",
+       "required": true
+      },
+      "legal": {
+       "kind": "text"
+      }
+     },
+     "tracks": [
+      {
+       "element": "wordmark",
+       "t0_s": 0,
+       "t1_s": 3,
+       "property": "scale",
+       "from": 1.0,
+       "to": 1.08,
+       "easing": "drift",
+       "confidence": "interpretation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": "ref-yoki-numbers-line-v0",
+   "name": "Typed hook, hero number, threshold line (from Surya's reference video)",
+   "version": "0.3",
+   "derived_from": [
+    {
+     "film": "reference:video-f456a30d.mp4 (app-made Yoki film, not an Apple film)",
+     "dna_row_ids": [
+      "REF-observed-1fps"
+     ],
+     "weight": 1
+    }
+   ],
+   "canvas": {
+    "w": 1280,
+    "h": 720,
+    "fps": 30,
+    "aspect": "16:9"
+   },
+   "palette": {
+    "bg": [
+     "#050816",
+     "#0b1030"
+    ],
+    "text": "#FFFFFF",
+    "accent": [
+     "#F59A23",
+     "#E8735A",
+     "#F5C46B"
+    ],
+    "grade": "dark navy radial vignette, centre glow",
+    "slots": {
+     "warn": "amber",
+     "limit": "coral",
+     "chip_bg": "dark slate"
+    }
+   },
+   "type_system": {
+    "font_stack": [
+     "SF Pro Display",
+     "Inter",
+     "system-ui"
+    ],
+    "entrance": "type_on_cursor",
+    "stagger_s_per_char": null,
+    "cursor": {
+     "color": "#F59A23",
+     "shape": "solid block"
+    },
+    "sizes_px_1080": {
+     "note": "unknown, measure from frames"
+    }
+   },
+   "easings": {
+    "ease_out_slam": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.16,
+      1,
+      0.3,
+      1
+     ],
+     "measured": false,
+     "note": "spec section 8, INTERPRETATION, ~400ms"
+    },
+    "ease_out_caption": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.33,
+      1,
+      0.68,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, ~300ms"
+    },
+    "drift": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.45,
+      0.05,
+      0.55,
+      0.95
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION"
+    },
+    "morph_in_out": {
+     "kind": "cubic_bezier",
+     "p": [
+      0.65,
+      0,
+      0.35,
+      1
+     ],
+     "measured": false,
+     "note": "spec INTERPRETATION, 10-20 frames"
+    },
+    "lum_ramp": {
+     "kind": "linear",
+     "measured": false,
+     "note": "spec INTERPRETATION: 10-15% luminance over 20-30 frames"
+    }
+   },
+   "scene_templates": [
+    {
+     "id": "hook_type_on",
+     "role": "hook",
+     "duration_s": {
+      "min": 8,
+      "typical": 10,
+      "max": 12
+     },
+     "slots": {
+      "line": {
+       "kind": "text",
+       "max_chars": 40,
+       "required": true
+      }
+     },
+     "tracks": [
+      {
+       "element": "cursor",
+       "t0_s": 0,
+       "t1_s": 1,
+       "property": "width",
+       "from": "small dash",
+       "to": "block",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "line",
+       "t0_s": 1,
+       "t1_s": 5,
+       "property": "letter_reveal",
+       "from": 0,
+       "to": 1,
+       "easing": "linear",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "line",
+       "t0_s": 4,
+       "t1_s": 7,
+       "property": "scale",
+       "from": 1,
+       "to": "~2.2 (zoomed tight on end of line)",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "line",
+       "t0_s": 7,
+       "t1_s": 9,
+       "property": "scale",
+       "from": "~2.2",
+       "to": 1,
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "line",
+       "t0_s": 9,
+       "t1_s": 10,
+       "property": "color",
+       "from": "white",
+       "to": "dim grey with one word kept white",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      }
+     ],
+     "camera": {
+      "move": "push_in"
+     }
+    },
+    {
+     "id": "hero_number_chips",
+     "role": "hero_number",
+     "duration_s": {
+      "typical": 9
+     },
+     "slots": {
+      "total": {
+       "kind": "number"
+      },
+      "label": {
+       "kind": "text"
+      },
+      "chip": {
+       "kind": "number"
+      }
+     },
+     "tracks": [
+      {
+       "element": "progress_bar",
+       "t0_s": 10,
+       "t1_s": 11,
+       "property": "width",
+       "from": 0,
+       "to": "full",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "chip",
+       "t0_s": 12,
+       "t1_s": 15,
+       "property": "y",
+       "from": "below bar, tilted",
+       "to": "flies up into bar, shrinks",
+       "easing": "chip_fly",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "total",
+       "t0_s": 15,
+       "t1_s": 15.5,
+       "property": "count_up",
+       "from": 68400,
+       "to": 71200,
+       "easing": "ease_out",
+       "confidence": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "threshold_zoom",
+     "role": "zoom_detail",
+     "duration_s": {
+      "typical": 8
+     },
+     "slots": {
+      "limit": {
+       "kind": "number"
+      },
+      "buffer": {
+       "kind": "number"
+      }
+     },
+     "tracks": [
+      {
+       "element": "scene",
+       "t0_s": 21,
+       "t1_s": 26,
+       "property": "scale",
+       "from": 1,
+       "to": "~2",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      }
+     ]
+    },
+    {
+     "id": "closing_lockup",
+     "role": "closing_lockup",
+     "duration_s": {
+      "typical": 4
+     },
+     "slots": {
+      "brand": {
+       "kind": "text"
+      },
+      "tagline": {
+       "kind": "text"
+      }
+     },
+     "tracks": [
+      {
+       "element": "brand",
+       "t0_s": 33,
+       "t1_s": 34,
+       "property": "opacity",
+       "from": 0,
+       "to": 1,
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      },
+      {
+       "element": "underline",
+       "t0_s": 33,
+       "t1_s": 34,
+       "property": "width",
+       "from": 0,
+       "to": "brand width",
+       "easing": "ease_out",
+       "confidence": "read_from_study"
+      }
+     ]
+    }
+   ],
+   "transitions": [
+    {
+     "from": "hook_type_on",
+     "to": "hero_number_chips",
+     "kind": "match_zoom",
+     "duration_s": 1,
+     "easing": "ease_out"
+    }
+   ],
+   "audio": {
+    "music": "present, LRA 17.3 LU",
+    "loudness_lufs": -15.0,
+    "silence_policy": "short gap 31.50-32.02s before the close, tail 35.80-37.0s",
+    "measured": true,
+    "listened": false
+   },
+   "rhythm": {
+    "avg_shot_s": 9.25
+   },
+   "constraints": {
+    "no_sparkles": true,
+    "keep_user_copy_verbatim": true,
+    "no_repeat_text_shown_on_device": true,
+    "no_words_on_art_scenes": false
+   },
+   "provenance": {
+    "source_files": [
+     "/downloads/video-f456a30d.mp4"
+    ],
+    "status": "mixed",
+    "notes": "Container facts and loudness/silence measured with ffprobe/ffmpeg. Scene timings read from a 1 fps contact sheet, so +-1 s. No sub-second easing measured. Not yet frame-measured."
+   },
+   "recipe_kind": "reference",
+   "open_conflicts": [],
+   "evidence_refs": {
+    "source": "/downloads/video-f456a30d.mp4",
+    "measured": "container, loudness -15.0 LUFS, silence gaps",
+    "read_1fps": "scene timings +-1s"
+   }
+  },
+  {
+   "recipe_id": "variant_rules_v1",
+   "recipe_kind": "variant_rule",
+   "name": "How one recipe becomes many styles",
+   "version": "0.2",
+   "derived_from": [],
+   "canvas": {},
+   "palette": {},
+   "type_system": {},
+   "easings": {},
+   "scene_templates": [],
+   "transitions": [],
+   "audio": {},
+   "rhythm": {},
+   "provenance": {
+    "source_files": [],
+    "status": "inferred",
+    "notes": "Design rules, not Apple data."
+   },
+   "variants": {
+    "axes": {
+     "rhythm_scale": [
+      0.7,
+      1.0,
+      1.4
+     ],
+     "accent_set": "any 2-3 brand colours; never hue-cycled",
+     "caption_placement": [
+      "center",
+      "lower_left",
+      "right",
+      "split_flank"
+     ],
+     "entrance": [
+      "hard_word_cards",
+      "type_on_chars_4f",
+      "type_on_cursor",
+      "build_teardown"
+     ],
+     "regime_mix": "hook block + 1-2 proof blocks from different presets + restatement + quiet_close (regime mixing, coverage matrix gap 1)",
+     "audio_policy": [
+      "no bed",
+      "bed + onset snap 0.67 (energetic only)",
+      "bed, 0 snap (held take)"
+     ]
+    },
+    "limits": "rhythm_scale must keep shot count >= 2 and respect black-beat rule (1 frame, fast presets only); content bridge requires match check; no dissolves unless user picks a fade"
+   }
+  }
+ ]
+}
